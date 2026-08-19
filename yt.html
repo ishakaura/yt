@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sort and Reverse Strings</title>
+</head>
+
+<body>
+
+    <h2>Sort and Reverse Strings</h2>
+
+    <p id="output"></p>
+
+    <script>
+
+        // Create an array of strings
+        let fruits = ["Mango", "Apple", "Banana", "Orange"];
+
+        // Sort strings alphabetically
+        fruits.sort();
+
+        let sorted = "Sorted: " + fruits.join(", ");
+
+        // Reverse the strings
+        fruits.reverse();
+
+        let reversed = "<br>Reversed: " + fruits.join(", ");
+
+        // Display result
+        document.getElementById("output").innerHTML =
+            sorted + reversed;
+
+    </script>
+
+</body>
+</html>
